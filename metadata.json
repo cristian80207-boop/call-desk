@@ -1,0 +1,6 @@
+{
+  "name": "CallDesk",
+  "description": "Installable AI call receptionist app that answers calls like a customer service bot, asks custom screening questions, and summarizes caller intent.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
